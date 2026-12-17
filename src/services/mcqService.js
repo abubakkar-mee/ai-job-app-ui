@@ -1,7 +1,6 @@
 
 import axios from "axios";
-
-const API_URL = "https://ai-job-app-server.onrender.com/api/mcq";
+const API_URL = "https://ai-job-app-server-production.up.railway.app/api/mcq";
 
 export const generateMCQs = async (prompt) => {
   const response = await axios.post(`${API_URL}/generate`, {
